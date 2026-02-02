@@ -40,10 +40,10 @@ The app supports both **personal** use (your own projects and time) and **team**
 -   **Charts** – Time spent over time, tickets completed, top projects, day-of-week distribution, top applications (mock).
 -   **Date range** – Pick a range to filter all stats.
 
-### Agent Jerry (UI / Future)
+### Agent Jerry
 
--   **Chat page** – Placeholder for an AI assistant (Jerry) for time tracking and work sessions (e.g. start/pause timer, log time, daily summary).
--   **Floating button** – Quick access to Jerry from any navigator page.
+-   **Chat** – Jerry is like a sports agent for the employee: he helps them look good by championing their work, framing impact, and giving advice that makes their contributions shine. Powered by [OpenAI](https://openai.com) when `OPENAI_API_KEY` is set.
+-   **Floating button** – Quick access to Jerry from any navigator page. If `OPENAI_API_KEY` is not set, the chat still opens and shows a short setup message.
 
 ### Recordings (UI / Future)
 
@@ -91,6 +91,8 @@ The app supports both **personal** use (your own projects and time) and **team**
     - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` – your Supabase anon/publishable key
 
     These are in your [Supabase project API settings](https://supabase.com/dashboard/project/_/settings/api).
+
+    **Optional – Agent Jerry chat:** set `OPENAI_API_KEY` to enable AI. Without it, the chat opens but tells the user to add the key.
 
 3. Run the dev server:
 
